@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <title>Сложно сосредоточиться</title>
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__indicator" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,92 @@
           </li>
         </ul>
       </nav>
+      <h1 class="display-title header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+    <main class="content">
+      <section class="section section_type_split" aria-labelledby="section-1">
+        <h2 class="section__title" id="section-1">Почему сосредоточиться так сложно</h2>
+        <div class="section__body">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Когда мы прыгаем между несколькими делами, мозг тратит время на переключение. Даже если кажется, что всё идёт одновременно, на каждом новом шаге приходится заново вспоминать, где мы остановились. Об этом рассказывает <a class="article-link" href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener noreferrer">исследование</a> о переключении между задачами.</p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>Уведомления и ленты дают быструю награду. Задача, на которую нужно потратить час, конкурирует с сообщением, которое можно проверить прямо сейчас. Чем чаще мы выбираем быстрый ответ, тем сложнее оставаться с одной задачей надолго.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_type_wide" aria-labelledby="section-2">
+        <h2 class="section__title" id="section-2">Что снижает концентрацию внимания?</h2>
+        <div class="section__body">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Когда дел слишком много, легко принять занятость за продуктивность. На деле каждая смена контекста отнимает часть внимания, которое можно было направить на работу.</p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Еда</h3>
+            <p>Если давно не ел, голод сам становится источником отвлечения. А после тяжёлого обеда иногда хочется не решать задачу, а немного отдохнуть. Удобнее заметить, при каком режиме тебе проще работать.</p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>Телефон достаточно оставить рядом, чтобы рука время от времени тянулась к нему. Перенеси его подальше и отключи уведомления, которые не требуют немедленного ответа.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_type_split" aria-labelledby="section-3">
+        <h2 class="section__title" id="section-3">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="section__body">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="article">
+            <h4 class="title-decor article__title_regular">Представьте небо и облака</h4>
+            <p>Когда в голову приходит посторонняя мысль, не нужно спорить с ней. Представьте, что она проплывает мимо, как облако. Затем вернитесь к одному следующему шагу задачи.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__title_regular">Включите музыку</h4>
+            <p>Попробуйте тихую музыку без слов или ровный фоновый шум. Они могут скрыть случайные звуки вокруг. Если музыка сама забирает внимание, лучше оставить тишину.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__title_regular">Прогуляйтесь</h4>
+            <p>Короткая прогулка помогает сменить обстановку. Встаньте, пройдитесь вокруг дома, а перед возвращением решите, с чего продолжите работу.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__title_regular">Хорошо ешьте</h4>
+            <p>Подготовьте воду и подходящий перекус заранее. Так не придётся искать еду в момент, когда вы уже сосредоточились.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__title_regular">Читайте</h4>
+            <p>Чтение требует держать в голове несколько страниц подряд. Начните с небольшого отрывка и уберите уведомления. Когда ловите себя на отвлечении, спокойно возвращайтесь к строке, где остановились.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="title-decor" id="gallery-title">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__item gallery__item_type_sunset">
+            <img class="gallery__image" src="./images/sunset.png" alt="Закат между горами у озера" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_type_ice-cream">
+            <img class="gallery__image" src="./images/ice-cream.png" alt="Три порции мороженого с украшениями" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_type_tape">
+            <img class="gallery__image" src="./images/tape.png" alt="Кассета с надписью MIX" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_type_books">
+            <img class="gallery__image" src="./images/books.png" alt="Стопка книг с чашкой наверху" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_type_street">
+            <img class="gallery__image" src="./images/street.png" alt="Улица между домами на закате" loading="lazy" />
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <p class="display-title footer__title">focus</p>
+    </footer>
   </body>
 </html>
