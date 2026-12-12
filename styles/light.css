@@ -5,6 +5,7 @@
     --text-color: #353430;
     --display-color: #ffc2e6;
     --accent-color: #ff8dcb;
+    --shadow-color: #ff0070;
     --highlight-text: #353430;
     --interface-color: #353430;
     --interface-hover: rgb(53 52 48 / 0.4);
@@ -19,6 +20,7 @@
   --text-color: #353430;
   --display-color: #ffc2e6;
   --accent-color: #ff8dcb;
+  --shadow-color: #ff0070;
   --highlight-text: #353430;
   --interface-color: #353430;
   --interface-hover: rgb(53 52 48 / 0.4);

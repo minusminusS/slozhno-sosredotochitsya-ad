@@ -11,7 +11,6 @@
 .footer {
   position: relative;
   min-block-size: 668px;
-  block-size: 100vh;
   block-size: 100dvb;
   padding: var(--page-padding);
 }
@@ -114,7 +113,7 @@
 }
 
 .header__title {
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--shadow-color);
 }
 
 .header__description {
@@ -157,7 +156,7 @@
 
 .article-link {
   text-decoration: none;
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--shadow-color);
 }
 
 .article-link:hover {
@@ -189,7 +188,7 @@
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--shadow-color);
 }
 
 @media (width >= 768px) {
@@ -254,5 +253,10 @@
 
   .section_type_wide .section__body {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .header__description,
+  .section_type_wide .article p {
+    letter-spacing: -0.2px;
   }
 }
