@@ -241,6 +241,20 @@
   }
 }
 
+@media (768px <= width < 1024px) {
+  .keep-together {
+    white-space: nowrap;
+  }
+
+  .header__title {
+    text-shadow: 4px 4px 0 var(--accent-color);
+  }
+
+  .footer__title {
+    text-shadow: 2px 2px 0 var(--accent-color);
+  }
+}
+
 @media (width >= 1024px) {
   .header__theme-menu {
     align-self: start;
